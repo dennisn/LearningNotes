@@ -9,3 +9,11 @@
 5. [Big Data for Data Engineer](./BigDataForDataEngineer.md)
 6. Data Engineering in the Cloud
 7. Real-time Data Processing for Data Engineers
+
+## Learn Microsoft
+
+Ref: https://share.google/aimode/uOIzCP6QgKLkyxFkb 
+
+### Power BI
+
+- [Get started with Ms data analytics](./GetStartedWithMsDataAnalytics.md)

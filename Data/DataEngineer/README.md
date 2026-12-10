@@ -17,3 +17,4 @@ Ref: https://share.google/aimode/uOIzCP6QgKLkyxFkb
 ### Power BI
 
 - [Get started with Ms data analytics](./GetStartedWithMsDataAnalytics.md)
+- [Introduction to Data Modeling for Power BI](./SqlBi_IntroToDataModelingForPowerBI.md)

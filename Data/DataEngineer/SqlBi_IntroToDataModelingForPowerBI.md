@@ -21,3 +21,24 @@
 - **Star Schema**: one-fact <--> many-dimension
   - Each *fact* table, with related *dimension* tables form a star schema
   - *Dimention* tables can be shared
+
+## Data modeling scenarios
+
+### Header/details tables
+- Example: Two tables: invoice and line-item
+  - Pit falls: two fact tables: invoice and line-item, with relationship link the two together
+- Problem analysis
+  - Filter from invoice -> line-item: works as one-to-many relationship
+  - Filter from line-item -> invoice: won't works as "fact" in invoice will be counted "mulitple times" for line-items
+- Solution: de-nomalize the tables
+  - Line-item table: link to invoice's dimension tables directly instead of via invoice
+
+### Multiple fact tables
+- Example: Sales & Costs
+  - Pit falls: denomalise both tables --> no relationship between them
+- Problems: unable to produce "combined" analysis of the two tables (e.g. Total sales & total costs per product)
+- Solution: create a dimension table that link the two "fact" tables, then filter on it
+
+### Handling multiple dates
+
+### Events with different durations
